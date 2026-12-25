@@ -1,159 +1,146 @@
-<!-- ============ HEADER BANNER ============ -->
-<div align="center">
+# 👋 Hey there! I'm Mohan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Mohan%20G&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20C%23%20%2F%20.NET%20Backend%20Developer&descSize=22&descAlignY=58" width="100%" />
+<h3 align="center">
+  🚀 Full-Stack Developer | .NET & React Enthusiast | Lifelong Learner
+</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=7C5CFF&center=true&vCenter=true&width=760&height=45&lines=Building+secure+%26+scalable+REST+APIs;Concurrency-safe+checkout+%26+transactional+workflows;ASP.NET+Core+%7C+EF+Core+%7C+SQL+Server+%7C+Docker;861+automated+tests+and+counting;Open+to+Junior+.NET+Backend+roles" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Real-World+Applications+%F0%9F%9A%80;Crafting+Modern+Web+Experiences+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9C%A8;Learning+Something+New+Every+Day+%F0%9F%93%9A" alt="Typing SVG" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:007CF0,100:7928CA&height=180&section=header&text=Welcome%20To%20My%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
 
-<a href="https://www.linkedin.com/in/mohanmohan"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mhan99346@gmail.com"><img src="https://img.shields.io/badge/Gmail-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-2EA44F?style=for-the-badge&logo=target&logoColor=white" />
-<img src="https://komarev.com/ghpvc/?username=mohantechiedev-hue&label=Profile%20Views&color=7C5CFF&style=for-the-badge" />
+## 👨‍💻 About Me
 
-</div>
+Hey! I'm **Mohan**, a developer passionate about building modern, scalable, and user-friendly applications.
 
-<br/>
+I enjoy exploring new technologies, solving problems, and transforming ideas into real-world software.
 
-## 👋 About Me
+- 🔭 Currently building **CommerceCore** – A full-stack e-commerce platform.
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- ⚡ Working with **.NET, C#, React, TypeScript, and SQL**.
+- 🌱 Continuously improving my JavaScript and Data Structures & Algorithms skills.
+- 🎯 Focused on writing clean code and building production-ready applications.
+- 🚀 Believe in learning by building.
 
-```csharp
-public class Mohan : IBackendDeveloper
-{
-    public string Location   => "Chennai, India";
-    public string Education  => "BCA (2025)";
-    public string Focus      => "REST APIs · Transactions · Concurrency · Data Consistency";
-    public string[] Stack    => ["C#", ".NET 10", "ASP.NET Core", "EF Core", "SQL Server"];
-    public string Mindset    => "Make it work, make it right, make it tested.";
-    public bool OpenToWork   => true;
-}
-```
+> "Great software isn't built in a day. It's built one line of code at a time."
 
-- 🔭 Built **CommerceCore**, a full-stack e-commerce and order management system
-- 🔐 I care about **security, data consistency and clean API design**
-- 🧪 **861 automated tests** across backend, frontend and end-to-end
-- 📍 Open to relocation and remote roles
-- 📫 **mhan99346@gmail.com**
+---
 
-<br/>
+## 🛠️ Tech Stack & Tools
 
-## 🛠️ Tech Arsenal
+### 💻 Programming Languages
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,js,ts,python,java,cpp" />
+</p>
 
-| Layer | Technologies |
-|:--|:--|
-| **Backend** | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Database** | ![SQL Server](https://img.shields.io/badge/SQL%20Server%202022-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Testing** | ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) |
+### 🌐 Frontend Development
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
+</p>
 
-**Core concepts:** `REST API design` · `SOLID` · `Dependency Injection` · `Clean Architecture` · `Repository & Unit of Work` · `Async/Await` · `JWT & RBAC` · `Transactions` · `Concurrency Control`
+### ⚙️ Backend Development
 
-<br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,express" />
+</p>
 
-## 🚀 Featured Project: CommerceCore
+### 🗄️ Database & Cloud
 
-> **A full-stack e-commerce and order management system, built as a modular monolith.**
-> Designed around one hard problem: *many customers buying the last item at the same time.*
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,azure,redis,docker" />
+</p>
 
-<div align="center">
+### 🔧 Development Tools
 
-| 🧱 Backend | 🎨 Frontend | 🐳 DevOps | 📖 Docs |
-|:--:|:--:|:--:|:--:|
-| .NET 10, ASP.NET Core Web API, EF Core 10, SQL Server 2022 | React, TypeScript, Vite | Docker Compose, Caddy, GitHub Actions CI | Swagger / OpenAPI, health and readiness endpoints |
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,linux" />
+</p>
 
-</div>
+---
 
-### 🔒 How checkout stays correct under concurrency
+## 🚀 Featured Projects
 
-```mermaid
-flowchart LR
-    A([Checkout request]) --> B[SemaphoreSlim<br/>coordinates checkout]
-    B --> C[Begin SQL transaction]
-    C --> D[Atomic conditional<br/>stock deduction<br/>UPDLOCK / ROWLOCK]
-    D -->|Stock available| E[Create order +<br/>update inventory]
-    D -->|Insufficient stock| F[/HTTP 409 Conflict/]
-    E --> G([Commit: order and stock stay consistent])
-    F --> H([Rollback: nothing changes])
-```
+### 🛒 CommerceCore – Full-Stack E-Commerce Platform
 
-### ✨ Engineering highlights
+A modern e-commerce application designed with a focus on secure authentication, product management, shopping cart, checkout, and reliable order processing.
 
-| | Feature | What it does |
-|:--:|:--|:--|
-| 🔒 | **Concurrency-safe checkout** | `SemaphoreSlim` coordination, SQL Server `UPDLOCK` / `ROWLOCK` hints and atomic conditional stock deduction prevent overselling |
-| 🧾 | **Transactional checkout** | Order creation and inventory updates succeed or fail together, keeping the database consistent |
-| ⚠️ | **Clear failure handling** | Insufficient stock returns **HTTP 409 Conflict** |
-| 🔑 | **Authentication and roles** | JWT with refresh-token handling, plus role-based access for Guest, Customer, Staff and Admin |
-| 🖼️ | **Image uploads** | Validation and storage for product images |
-| 🩺 | **Production touches** | Health and readiness endpoints, Caddy reverse proxy, full-stack Docker Compose setup |
+**Technologies:** .NET 10, ASP.NET Core Web API, Entity Framework Core, React, TypeScript, SQL Server, PostgreSQL.
 
-### ✅ Quality you can verify
+- 🔐 Authentication and authorization.
+- 📦 Product and category management.
+- 🛍️ Shopping cart and checkout.
+- 🖼️ Product image storage.
+- 📊 Inventory and order management.
+- ☁️ Cloud deployment architecture.
 
-<div align="center">
+🔗 **Live Demo:** [CommerceCore](https://commercecore-eta.vercel.app/)
 
-| 🧪 Backend (xUnit) | 🧪 Frontend (Vitest) | 🎭 End-to-end (Playwright) | 🏗️ Build |
-|:--:|:--:|:--:|:--:|
-| **282** passing | **491** passing | **88** passing | **0** warnings |
+🔗 **Source Code:** [GitHub Repository](https://github.com/mohantechiedev-hue/CommerceCore)
 
-</div>
+---
 
-<div align="center">
+## 📊 GitHub Statistics
 
-### 👉 [**View CommerceCore on GitHub**](https://github.com/mohantechiedev-hue?tab=repositories) <!-- Replace with your CommerceCore repo URL -->
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohantechiedev-hue&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohantechiedev-hue&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mohantechiedev-hue&theme=tokyonight&hide_border=true" width="70%" />
+</p>
 
-<br/>
+---
 
-## 📊 GitHub Analytics
+## 🐍 Watch My Contributions Get Eaten!
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mohantechiedev-hue/mohantechiedev-hue/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mohantechiedev-hue&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohantechiedev-hue&layout=compact&theme=tokyonight&hide_border=true" />
+---
 
-<img src="https://streak-stats.demolab.com?user=mohantechiedev-hue&theme=tokyonight&hide_border=true" />
+## 🎯 My Developer Journey
 
-<img src="https://github-profile-trophy.vercel.app/?username=mohantechiedev-hue&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+- [x] Started learning programming and web development.
+- [x] Explored frontend and backend development.
+- [x] Started building real-world projects.
+- [x] Developed the CommerceCore e-commerce platform.
+- [ ] Strengthen Data Structures & Algorithms.
+- [ ] Build more scalable full-stack applications.
+- [ ] Contribute to open-source projects.
+- [ ] Become a better software engineer every day.
 
-</div>
+---
 
-<br/>
+## 🤝 Let's Connect!
 
-## 🎯 Currently
+I'm always interested in connecting with developers, sharing knowledge, and exploring exciting opportunities.
 
-| | |
-|:--|:--|
-| 🌱 **Learning** | Clean Architecture, SQL performance tuning, Azure deployment |
-| 🔨 **Building** | More backend projects with a focus on scalability |
-| 💼 **Looking for** | A Junior .NET Backend Developer role where I can learn from senior engineers and ship real features |
+<p align="center">
+  <a href="https://github.com/mohantechiedev-hue">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-<details>
-<summary><b>💡 What I can bring to your team</b></summary>
-<br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohantechiedev-hue&label=Profile%20Views&color=00F7FF&style=for-the-badge" />
+</p>
 
-- I design APIs around **data correctness first**: transactions, locking and clear error responses.
-- I **write tests alongside features**, from unit tests to browser-level end-to-end flows.
-- I'm comfortable with the full workflow: **code → container → CI → docs**.
-- I pick up new tools fast and explain my design decisions clearly.
+<h3 align="center">
+  ⭐ Thanks for visiting my profile! 
+  <br/>
+  Keep Building. Keep Learning. Keep Growing. 🚀
+</h3>
 
-</details>
-
-<br/>
-
-<div align="center">
-
-### 🤝 Let's build something great together
-
-<a href="https://www.linkedin.com/in/mohanmohan"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mhan99346@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7928CA,50:007CF0,100:00F7FF&height=120&section=footer" width="100%" />
+</p>
