@@ -78,7 +78,7 @@ A modern e-commerce application designed with a focus on secure authentication, 
 - 📊 Inventory and order management.
 - ☁️ Cloud deployment architecture.
 
-🔗 **Live Demo:** [CommerceCore](https://commercecore-eta.vercel.app/)
+🔗 **Live Demo:** [CommerceCore](https://commercecore-mohan-48d7.vercel.app/)
 
 🔗 **Source Code:** [GitHub Repository](https://github.com/mohantechiedev-hue/CommerceCore)
 
